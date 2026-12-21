@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ElsterSide Labs</title>
-<meta name="description" content="ElsterSide Labs: AI music workflows in real DAW sessions. Built by a producer. Real tests, honest results, no hype.">
+<meta name="description" content="ElsterSide Labs. AI music. Real tests. No hype. Built by a producer. Tested in real DAW sessions.">
 <meta property="og:title" content="ElsterSide Labs">
-<meta property="og:description" content="AI music workflows in real DAW sessions. Built by a producer.">
+<meta property="og:description" content="AI music. Real tests. No hype. Built by a producer, tested in real DAW sessions.">
 <meta property="og:image" content="https://elstersidestudios.de/labs/og-labs.jpg">
 <meta property="og:url" content="https://elstersidestudios.de/labs/">
 <meta name="theme-color" content="#121416">
@@ -51,8 +51,7 @@ body{margin:0;background:var(--black);color:var(--white);font-family:Archivo,Ari
 <header>
   <div class="els-brand">ElsterSide <span>Labs.</span></div>
   <nav class="els-socials" aria-label="Social media">
-    <!-- Replace the Instagram label with the verified profile link before launch. -->
-    <span>Instagram</span>
+    <a href="https://www.instagram.com/elstersidelabs/" target="_blank" rel="noopener noreferrer">Instagram</a>
     <a href="https://www.youtube.com/@ElsterSideLabs" target="_blank" rel="noopener noreferrer">YouTube</a>
   </nav>
 </header>
@@ -70,7 +69,7 @@ body{margin:0;background:var(--black);color:var(--white);font-family:Archivo,Ari
 <script>
 {
 const root=document.getElementById('els-red-refined'); const main=root.querySelector('.els-stage'),box=root.querySelector('.els-bird'),cv=root.querySelector('canvas'),ctx=cv.getContext('2d');
-const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches,mq=matchMedia('(max-width: 650px)');let small=mq.matches;mq.addEventListener?.('change',e=>{small=e.matches});
 const N=512;let px=null;
 let W=0,H=0,G=null,last=null,t=0,slices=[],gEnd=0,cool=0,nextWink=null,winkStart=-100;
 const eye={x0:.215,x1:.505,y0:.437,y1:.690,mid:.57};
@@ -169,9 +168,10 @@ function draw(){
       }
     }
   }
-  const g=ctx.createLinearGradient(0,0,W,0);g.addColorStop(0,'rgba(255,255,255,0)');g.addColorStop(.22,'rgba(242,241,235,.10)');g.addColorStop(.78,'rgba(242,241,235,.10)');g.addColorStop(1,'rgba(255,255,255,0)');
+  const g=ctx.createLinearGradient(0,0,W,0);g.addColorStop(0,'rgba(255,255,255,0)');const fa=small?.2:.10;g.addColorStop(.22,`rgba(242,241,235,${fa})`);g.addColorStop(.78,`rgba(242,241,235,${fa})`);g.addColorStop(1,'rgba(255,255,255,0)');
   ctx.lineWidth=1;ctx.strokeStyle=g;ctx.stroke(faint);
-  ctx.fillStyle='#121416';ctx.fill(black);
+  // on small screens the body is a touch darker than the page so the silhouette stays readable
+  ctx.fillStyle=small?'#060708':'#121416';ctx.fill(black);
   ctx.fillStyle='#F2F1EB';ctx.fill(white);ctx.strokeStyle='#EE3935';ctx.lineWidth=1;ctx.stroke(red);
 }
 // the glitches run on a 4-bar house loop at 124 BPM: the one, a few ghosts, a fill in bar four
