@@ -37,7 +37,7 @@
 - **Ken Burns:** zoom-out auf companies, zoom-in auf mixing + index
 - **OG Tags:** Alle Seiten haben Open Graph + Twitter Card Meta-Tags
 - **Fonts:** Playfair Display, JetBrains Mono — Google Fonts
-- **Farben:** `--amber: #b5662a` · `--cream: #eee9e3` · `--ink: #090e14`
+- **Farben:** `--red: #d40000` (Rosso Corsa, nur Linien, Punkte, Flächen; kein kleiner Text) · `--cream: #eee9e3` · `--ink: #090e14`
 
 ---
 
