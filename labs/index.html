@@ -4,72 +4,76 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ElsterSide Labs</title>
-<meta name="claude:search" content="Minimal landing page for ElsterSide Labs, the AI audio and software line of ElsterSide Studios. On a flat ultramarine field, a magpie with an eye patch is drawn entirely from horizontal signal lines like an oscilloscope, and a quick cursor move disturbs the lines under it. The transmission glitches in a steady house rhythm: slices of lines tear sideways, drop out or flip black and white, with a fill every four bars. Poster-style teaser page with the wide wordmark, one line of copy and legal links.">
 <meta name="description" content="ElsterSide Labs: AI music workflows in real DAW sessions. Built by a producer. Real tests, honest results, no hype.">
 <meta property="og:title" content="ElsterSide Labs">
 <meta property="og:description" content="AI music workflows in real DAW sessions. Built by a producer.">
 <meta property="og:image" content="https://elstersidestudios.de/labs/og-labs.jpg">
 <meta property="og:url" content="https://elstersidestudios.de/labs/">
-<meta name="theme-color" content="#2440ff">
+<meta name="theme-color" content="#121416">
 <link rel="canonical" href="https://elstersidestudios.de/labs/">
 <link rel="icon" href="magpie-mark.webp" type="image/webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
 <style>
-/* Plan: one flat wing-blue field. The magpie is drawn from signal lines (black and white, like the bird), Archivo stretched wide for the wordmark. */
-:root{color-scheme:dark;--blue:#2440ff;--ink:#fff;--soft:rgba(255,255,255,.82);--line:rgba(255,255,255,.35)}
+/* ElsterSide Labs — approved Signal Red identity, December 2026.
+   Original magpie mask and 124 BPM gesture, now restrained. */
+:root{color-scheme:dark;--red:#EE3935;--black:#121416;--white:#F2F1EB;--muted:#b6b7b7}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--blue);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1px}
-a:focus-visible{outline:2px solid var(--ink);outline-offset:4px;border-radius:2px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--black);color:var(--white);font-family:Archivo,Arial,sans-serif;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+#els-red-refined{min-height:100svh;display:flex;flex-direction:column;overflow:hidden;padding:clamp(18px,4vw,42px);box-sizing:border-box}
+#els-red-refined header,#els-red-refined footer,#els-red-refined .els-grid{width:100%;max-width:1280px;margin-inline:auto}
+#els-red-refined header{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff24;padding:0 0 18px;font-size:13px;font-weight:600;gap:14px}
+#els-red-refined .els-brand{letter-spacing:-.03em;font-size:16px}
+#els-red-refined .els-brand span{color:var(--red)}
+#els-red-refined .els-socials{display:flex;gap:18px;font-size:14px;color:#cececa}
+#els-red-refined .els-grid{min-height:450px;flex:1;display:grid;grid-template-columns:1.04fr 1fr;align-items:center;gap:0;position:relative}
+#els-red-refined .els-copy{position:relative;z-index:2;padding:44px 0}
+#els-red-refined .els-copy h1{font-family:Archivo,Arial,sans-serif;font-size:clamp(32px,6.52vw,82px);font-weight:900;font-variation-settings:"wdth" 105;line-height:.91;letter-spacing:-.06em;margin:0 0 26px;color:var(--white);max-width:100%}
+#els-red-refined .els-copy h1 span{display:block;color:var(--red);font-size:1.36em;line-height:.89;margin-top:8px}
+#els-red-refined .els-tagline{font-size:clamp(18px,2.4vw,27px);font-weight:600;letter-spacing:-.025em;line-height:1.25;margin:0 0 13px}
+#els-red-refined .els-desc{color:var(--muted);max-width:33ch;font-size:16px;line-height:1.55;margin:0 0 25px}
+#els-red-refined .els-status{display:inline-flex;align-items:center;gap:9px;font-size:14px;font-weight:600;color:var(--white);padding:11px 0;border-bottom:2px solid var(--red);text-decoration:none}
+#els-red-refined .els-stage{position:relative;display:grid;place-items:center;min-height:410px;isolation:isolate;overflow:visible}
+#els-red-refined .els-stage canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#els-red-refined .els-bird{aspect-ratio:1;width:100%;max-width:460px}
+#els-red-refined .els-bird img{display:block;width:100%;height:auto}
+#els-red-refined footer{border-top:1px solid #ffffff24;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding-top:16px;color:#b1b2b1;font-size:13px}
+#els-red-refined footer div{display:flex;gap:20px}
+#els-red-refined footer a,#els-red-refined header a{color:inherit;text-decoration:none}
+#els-red-refined a:hover{color:var(--red)}
+#els-red-refined a:focus-visible{outline:2px solid var(--white);outline-offset:4px}
+@media(max-width:650px){#els-red-refined .els-grid{grid-template-columns:1fr;min-height:auto}#els-red-refined .els-copy{padding:46px 0 0}#els-red-refined .els-copy h1{font-size:clamp(30px,10.8vw,60px)}#els-red-refined .els-stage{min-height:285px;margin-top:8px;margin-bottom:12px}#els-red-refined .els-bird{width:min(92%,350px)}#els-red-refined .els-socials{gap:9px;font-size:12px}}
 </style>
 </head>
 <body>
-<style>
-main{position:relative;min-height:100svh;display:grid;grid-template-rows:1fr auto auto;padding:clamp(16px,3vh,32px) clamp(16px,4vw,48px) 20px;isolation:isolate}
-#scope{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
-</style>
-<main>
-<canvas id="scope" aria-hidden="true"></canvas>
-
-<style>
-.stage{display:grid;place-items:center;padding-block:clamp(8px,2vh,24px) 0}
-.bird{width:min(54svh,84vw);aspect-ratio:1}
-</style>
-<div class="stage"><div class="bird" id="bird" role="img" aria-label="The ElsterSide magpie with an eye patch, drawn from signal lines"></div></div>
-
-<style>
-.id{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,30ch);align-items:end;gap:12px 40px;margin-top:clamp(14px,3vh,32px)}
-h1{margin:0;font-weight:800;font-variation-settings:"wdth" 125;font-size:clamp(44px,10vw,164px);line-height:.88;letter-spacing:-.035em}
-.copy p{margin:0 0 .6em;font-size:17px;line-height:1.45}
-.copy .soon{color:var(--soft);font-size:15px;margin:0}
-@media (max-width:820px){.id{grid-template-columns:1fr;margin-top:0}.copy{max-width:36ch}h1{font-size:clamp(40px,14.4vw,120px)}.bird{width:min(58svh,88vw)}}
-footer{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:22px;padding-top:12px;border-top:1px solid var(--line);font-size:13px;color:var(--soft)}
-footer .home{margin-inline-end:auto;text-decoration:none}
-footer .home:hover{text-decoration:underline}
-</style>
-<section class="id">
-<h1>ElsterSide Labs</h1>
-<div class="copy">
-<p>AI music workflows in real DAW sessions. Built by a producer. Real tests, honest results, no hype.</p>
-<p class="soon">First experiments drop soon on Instagram, TikTok and YouTube.</p>
-</div>
-</section>
-<footer>
-<a class="home" href="https://elstersidestudios.de/">© 2026 ElsterSide Studios</a>
-<a href="https://elstersidestudios.de/impressum.html">Impressum</a>
-<a href="https://elstersidestudios.de/impressum.html#datenschutz">Datenschutz</a>
-</footer>
+<div id="els-red-refined">
+<header>
+  <div class="els-brand">ElsterSide <span>Labs.</span></div>
+  <nav class="els-socials" aria-label="Social media">
+    <!-- Replace the Instagram label with the verified profile link before launch. -->
+    <span>Instagram</span>
+    <a href="https://www.youtube.com/@ElsterSideLabs" target="_blank" rel="noopener noreferrer">YouTube</a>
+  </nav>
+</header>
+<main class="els-grid">
+  <section class="els-copy">
+    <h1>ELSTERSIDE<span>LABS.</span></h1>
+    <p class="els-tagline">AI music. Real tests. No hype.</p>
+    <p class="els-desc">Built by a producer. Tested in real DAW sessions.</p>
+    <a class="els-status" href="https://www.youtube.com/@ElsterSideLabs" target="_blank" rel="noopener noreferrer">Check our socials for updates.</a>
+  </section>
+  <div class="els-stage"><canvas aria-hidden="true"></canvas><div class="els-bird" role="img" aria-label="ElsterSide's eye-patched magpie, drawn in signal lines"><noscript><img src="magpie-src.webp" alt=""></noscript></div></div>
 </main>
-
+<footer><a href="https://elstersidestudios.de/">© 2026 ElsterSide Studios</a><div><a href="https://elstersidestudios.de/impressum.html">Impressum</a><a href="https://elstersidestudios.de/impressum.html#datenschutz">Datenschutz</a></div></footer>
+</div>
 <script>
 {
-const main=document.querySelector('main'),box=document.getElementById('bird'),cv=document.getElementById('scope'),ctx=cv.getContext('2d');
+const root=document.getElementById('els-red-refined'); const main=root.querySelector('.els-stage'),box=root.querySelector('.els-bird'),cv=root.querySelector('canvas'),ctx=cv.getContext('2d');
 const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const N=512;let px=null;
-let W=0,H=0,G=null,last=null,t=0,slices=[],gEnd=0,cool=0;
+let W=0,H=0,G=null,last=null,t=0,slices=[],gEnd=0,cool=0,nextWink=null,winkStart=-100;
+const eye={x0:.215,x1:.505,y0:.437,y1:.690,mid:.57};
 
 // sample the magpie once: brightness inside the silhouette, -1 outside
 const img=new Image();img.src='magpie-src.webp';
@@ -99,10 +103,10 @@ new ResizeObserver(size).observe(main);
 // a quick pointer move across the bird disturbs the rows under it
 const track=e=>{const m=main.getBoundingClientRect(),p={x:e.clientX-m.left,y:e.clientY-m.top},v=last?Math.hypot(p.x-last.x,p.y-last.y):0;last=p;
   if(still||!G||v<14||t<cool||t<gEnd)return;const{L,T,S,sp,rows}=G;if(p.x<L||p.x>L+S||p.y<T||p.y>T+S)return;
-  const i=Math.floor((p.y-T)/sp);slices=[{a:i-2,b:i+2+Math.floor(Math.random()*4),dx:(e.movementX<0?-1:1)*(6+Math.random()*S*.05)}];gEnd=t+.09;cool=t+.35};
-addEventListener('pointermove',track,{passive:true});
-addEventListener('pointerdown',track,{passive:true});
-document.documentElement.addEventListener('pointerleave',()=>{last=null});
+  const i=Math.floor((p.y-T)/sp);slices=[{a:i,b:i+1,dx:(e.movementX<0?-1:1)*(2+Math.random()*S*.018),accent:false}];gEnd=t+.075;cool=t+.42};
+main.addEventListener('pointermove',track,{passive:true});
+main.addEventListener('pointerdown',()=>{if(!still){winkStart=t;nextWink=t+11;}},{passive:true});
+main.addEventListener('pointerleave',()=>{last=null});
 
 function draw(){
   ctx.clearRect(0,0,W,H);
@@ -110,7 +114,20 @@ function draw(){
   const{L,T,S,rows,sp,half,n,B,r0,r1}=G;
   const tear=t<gEnd;
   const sl=i=>{if(!tear)return null;for(const c of slices)if(i>=c.a&&i<=c.b)return c;return null};
-  const faint=new Path2D(),white=new Path2D(),black=new Path2D();
+  const faint=new Path2D(),white=new Path2D(),black=new Path2D(),red=new Path2D();
+  const elapsed=t-winkStart;
+  // A brief eye-only blink. Sample from the original eye, compressing its white and iris together.
+  const close=elapsed>=0&&elapsed<.30?Math.sin(Math.PI*elapsed/.30):0;
+  const scale=1-.92*close;
+  const eyeValue=(i,k)=>{
+    const v=B[i*n+k], u=k*half/S, y=(i+.5)/rows;
+    if(close<.005||u<eye.x0||u>eye.x1||y<eye.y0||y>eye.y1||v<0)return v;
+    const sy=eye.mid+(y-eye.mid)/scale;
+    if(sy<eye.y0||sy>eye.y1)return 0;
+    const idx=Math.max(0,Math.min(rows-1,Math.floor(sy*rows)));
+    return Math.max(0,B[idx*n+k]);
+  };
+  let accentDrawn=false;
   for(let i=r0;i<=r1;i++){
     const c=sl(i);if(c&&c.drop)continue;const y=T+(i+.5)*sp,o=c?c.dx:0;
     // background signal: full width, broken where the bird is
@@ -123,15 +140,15 @@ function draw(){
   }
   // the bird: each row is a ribbon whose thickness follows dark (black) and light (white)
   for(let i=0;i<rows;i++){
-    const c=sl(i);if(c&&c.drop)continue;const y=T+(i+.5)*sp,o=c?c.dx:0,inv=c&&c.inv;let j=0;
+    const c=sl(i);const y=T+(i+.5)*sp,o=c?c.dx:0;let j=0;
     while(j<n){
       while(j<n&&B[i*n+j]<0)j++;
       const a=j;while(j<n&&B[i*n+j]>=0)j++;
       if(j-a<2)continue;
-      for(const[path,f]of inv?[[white,v=>1-v],[black,v=>v]]:[[black,v=>1-v],[white,v=>v]]){
+      for(const[path,f]of [[black,v=>1-v],[white,v=>v]]){
         const top=[],bot=[];
         for(let k=a;k<j;k++){
-          const x=L+k*half,v=B[i*n+k],cy=y+Math.sin(x*1.1/sp+t*3+i)*sp*.08,h=f(v)*sp*.48;
+          const x=L+k*half,v=eyeValue(i,k),cy=y+Math.sin(x*1.1/sp+i)*sp*.035,h=f(v)*sp*.48;
           top.push(x+o,cy-h);bot.push(x+o,cy+h);
         }
         path.moveTo(top[0],top[1]);
@@ -139,25 +156,38 @@ function draw(){
         for(let k=bot.length-2;k>=0;k-=2)path.lineTo(bot[k],bot[k+1]);
         path.closePath();
       }
+      // Never tint a whole ribbon: at most one short, one-pixel red trace per hit.
+      if(c&&c.accent&&!accentDrawn&&i===c.a){
+        let first=-1;
+        for(let k=a;k<j-4;k++){
+          if(B[i*n+k]>.52&&B[i*n+k+1]>.52&&B[i*n+k+2]>.52&&B[i*n+k+3]>.52){first=k;break}
+        }
+        if(first>=0){
+          const x=L+first*half+o,len=Math.min(S*.072,Math.max(7,(j-first-1)*half));
+          red.moveTo(x,y);red.lineTo(x+len,y);accentDrawn=true;
+        }
+      }
     }
   }
-  const g=ctx.createLinearGradient(0,0,W,0);g.addColorStop(0,'rgba(255,255,255,0)');g.addColorStop(.22,'rgba(255,255,255,.34)');g.addColorStop(.78,'rgba(255,255,255,.34)');g.addColorStop(1,'rgba(255,255,255,0)');
+  const g=ctx.createLinearGradient(0,0,W,0);g.addColorStop(0,'rgba(255,255,255,0)');g.addColorStop(.22,'rgba(242,241,235,.10)');g.addColorStop(.78,'rgba(242,241,235,.10)');g.addColorStop(1,'rgba(255,255,255,0)');
   ctx.lineWidth=1;ctx.strokeStyle=g;ctx.stroke(faint);
-  ctx.fillStyle='#000';ctx.fill(black);
-  ctx.fillStyle='#fff';ctx.fill(white);
+  ctx.fillStyle='#121416';ctx.fill(black);
+  ctx.fillStyle='#F2F1EB';ctx.fill(white);ctx.strokeStyle='#EE3935';ctx.lineWidth=1;ctx.stroke(red);
 }
 // the glitches run on a 4-bar house loop at 124 BPM: the one, a few ghosts, a fill in bar four
 const STEP=60/124/4,PAT=new Uint8Array(64);
-for(const[k,v]of[[0,3],[14,1],[26,1],[38,1],[46,2],[48,1],[51,2],[54,2],[56,1],[58,2],[60,2],[61,2],[62,3],[63,3]])PAT[k]=v;
+for(const[k,v]of[[0,2],[14,1],[26,1],[38,1],[52,1],[60,2]])PAT[k]=v;
 let t0=null,lastStep=-1;
 function hit(lv){
-  if(!G)return;const{rows,S}=G,m=lv===3?3+Math.floor(Math.random()*3):lv===2?2+Math.floor(Math.random()*2):1;slices=[];
-  for(let k=0;k<m;k++){const a=Math.floor(Math.random()*rows),h=1+Math.floor(Math.random()*rows*(lv===3?.18:.1));
-    slices.push({a,b:a+h,dx:(Math.random()<.5?-1:1)*(4+Math.random()*S*(lv===1?.03:lv===2?.07:.12)),drop:lv>1&&Math.random()<.18,inv:lv===3&&Math.random()<.55})}
-  gEnd=t+STEP*(lv===3?.9:.6);
+  if(!G)return;const{rows,S}=G;
+  const a=Math.floor(rows*.19+Math.random()*rows*.60);
+  slices=[{a,b:Math.min(rows-1,a+(lv===2?1:0)),dx:(Math.random()<.5?-1:1)*(2+Math.random()*S*.022),accent:lv===2}];
+  gEnd=t+(lv===2?.095:.065);
 }
 function frame(now){
   t=now/1000;if(t0===null)t0=t+.5;
+  if(nextWink===null)nextWink=t+5.0;
+  if(t>nextWink){winkStart=t;nextWink=t+9+Math.random()*5;}
   const st=Math.floor((t-t0)/STEP);if(st>=0&&st!==lastStep){lastStep=st;const p=PAT[st%64];if(p)hit(p)}
   draw();requestAnimationFrame(frame);
 }
